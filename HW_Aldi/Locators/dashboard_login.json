@@ -1,0 +1,18 @@
+{
+  "cookieAccept": "//div[@id='onetrust-button-group']//button[contains(.,'Accept')]",
+  "dialogConfirmButton": "//div[@aria-label='How would you like to shop?']//button[contains(.,'Confirm')]",
+  "signInRegisterButton": "//header//button[contains(.,'Sign In')]",
+  "welcomeBackButton": "//c-ciam-registration-and-login//button[contains(.,'Welcome back')]",
+
+  "emailInput": "//form[@class='login-form']//input[contains(@type,'email')]",
+  "passwordInput": "//form[@class='login-form']//input[contains(@type,'password')]",
+  "enabledLoginButton": "//form[@class='login-form']//button[contains(.,'Login')]",
+  "disabledLoginButton": "//button[contains(.,'Login')][@disabled]",
+  "aldiLogo": "//img[@class='logo-img']",
+
+  "invalidEmailError": "//div[@class='err-wrapper'][contains(.,'valid email address')]",
+  "invalidPasswordError": "//div[@class='err-text'][contains(.,'valid password')]",
+
+  "loginError": ".error-message",
+  "welcomeMessage": "//div[contains(.,'Welcome back!')]"
+}
