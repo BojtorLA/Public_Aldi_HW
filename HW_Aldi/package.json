@@ -6,6 +6,7 @@
   "scripts": {
     
     "run": "npx playwright test --config=playwright.config.js",
+    "test:api": "npx playwright test tests/API-Tasks.spec.js --config=playwright.config.js",
 
     "result": "npx playwright show-report"
   },
